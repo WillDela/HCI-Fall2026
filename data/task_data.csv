@@ -1,0 +1,6 @@
+timestamp,participant_id,task_name,success,duration_seconds,task_easy_rating,notes
+2026-12-01 23:01:44,P1,Task 1: Keep a record of a run,Yes,33.7,5,There is an entire tab to log a run and everything is clearly labeled out.
+2026-12-01 23:03:07,P1,Task 2: See how close you are to a weekly target,Yes,7.7,5,"Right on the home page, there is a tracker for miles ran this week, the weekly goal which is 12, and miles to go which is 8.9. All super easy to follow and keep track of. "
+2026-12-01 23:04:18,P1,Task 3: Find water on campus,Yes,20.7,5,There is a dedicated tab for water but there is a limited amount of water fountains marked on the map.  
+2026-12-01 23:14:23,P2,Task 2: See how close you are to a weekly target,Yes,9.3,5,really fast
+2026-12-01 23:14:39,P2,Task 3: Find water on campus,Yes,8.2,5,really fast
